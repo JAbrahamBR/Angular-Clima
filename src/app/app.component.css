@@ -1,0 +1,5 @@
+/* Centra el componente de tareas en la página */
+:host {
+  display: block;
+  margin-top: 60px;
+}
