@@ -1,5 +1,36 @@
-/* Centra el componente de tareas en la página */
 :host {
-  display: block;
-  margin-top: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f2f5;
+}
+.weather-card {
+  font-family: Arial, sans-serif;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  text-align: center;
+  width: 300px;
+}
+.weather-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.temp {
+  font-size: 4em;
+  font-weight: bold;
+  margin: 0;
+}
+.description {
+  text-transform: capitalize;
+  font-size: 1.2em;
+  color: #555;
+  margin-top: -10px;
+}
+.details {
+  margin-top: 20px;
+  color: #777;
 }

@@ -1,0 +1,12 @@
+<div class="weather-card" *ngIf="weatherData">
+  <h2>Clima en {{ weatherData.name }}</h2>
+  <div class="weather-main">
+    <img [src]="'https://openweathermap.org/img/wn/' + weatherData.weather[0].icon + '@2x.png'">
+    <p class="temp">{{ weatherData.main.temp | number:'1.0-0' }}°C</p>
+  </div>
+  <p class="description">{{ weatherData.weather[0].description | uppercase }}</p>
+  <div class="details">
+    <p>Humedad: {{ weatherData.main.humidity }}%</p>
+    <p>Viento: {{ weatherData.wind.speed }} m/s</p>
+  </div>
+</div>
